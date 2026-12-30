@@ -2,7 +2,7 @@
 
 Software QA Engineer & Test Automation Builder | Focused on **reproducible test engines, API & UI automation, database verification, mobile static analysis, and grounded AI-assisted testing**.
 
-> All featured QA repositories default to **English** and include **Chinese documentation / live `EN / 中文` UI toggles**.
+> All featured QA repositories default to **English** and include **Chinese documentation / live `EN / ZH` UI toggles**.
 
 ---
 
